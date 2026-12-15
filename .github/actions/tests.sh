@@ -13,4 +13,4 @@ php lib/pkp/lib/vendor/bin/phpunit \
 
 php lib/pkp/tools/installPluginVersion.php plugins/generic/zenodo/version.xml
 
-npx cypress run --headless --browser chrome --config '{"specPattern":["plugins/generic/zenodo/cypress/tests/functional/*.cy.{js,jsx,ts,tsx}"]}'
+npx cypress run --headless --browser "${PKP_CYPRESS_BROWSER:-chrome}" --config '{"specPattern":["plugins/generic/zenodo/cypress/tests/functional/*.cy.{js,jsx,ts,tsx}"]}'
